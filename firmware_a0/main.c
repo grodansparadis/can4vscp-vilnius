@@ -80,7 +80,7 @@ extern const rom int log_Table[]; // log10 for Hummidity measurement
 // The device URL (max 32 characters including null termination)
 const uint8_t vscp_deviceURL[] = "www.eurosource.se/paris_002.xml";
 
-volatile unsigned long measurement_clock; // Clock for measurments
+volatile unsigned long measurement_clock; // Clock for measurements
 
 BYTE seconds; // counter for seconds
 BYTE minutes; // counter for minutes
@@ -212,7 +212,7 @@ void main() {
         vscp_imsg.flags = 0;
         vscp_getEvent();
 
-        // do a meaurement if needed
+        // do a measurement if needed
         if (measurement_clock > 1000) {
 
             measurement_clock = 0;
@@ -409,7 +409,7 @@ void init() {
 void init_app_ram(void) {
     unsigned char i;
 
-    measurement_clock = 0; // start a new meaurement cycle
+    measurement_clock = 0; // start a new measurement cycle
 
     seconds = 0;
     minutes = 0;
@@ -1192,7 +1192,7 @@ uint8_t vscp_writeAppReg(uint8_t reg, uint8_t val) {
 }
 
 ///////////////////////////////////////////////////////////////////////////////
-// Send Decsion Matrix Information
+// Send Decision Matrix Information
 //
 
 void sendDMatrixInfo(void) {
@@ -1228,7 +1228,7 @@ void SendInformationEvent(unsigned char idx, unsigned char eventClass, unsigned 
 ///////////////////////////////////////////////////////////////////////////////
 // Do decision Matrix handling
 // 
-// The routine expects vscp_imsg to contain a vaild incoming event
+// The routine expects vscp_imsg to contain a valid incoming event
 //
 
 void doDM(void) {

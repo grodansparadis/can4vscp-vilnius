@@ -7,6 +7,9 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Fixed firmware bugs: decision matrix flags read from the originating address byte, page 2 (decision matrix) writes checked page 3, page 1 EEPROM overlap (channel 3 event class, now after the decision matrix), A/D value registers writable, alarm zone/subzone, alarm status bits (now bit 1 low, bit 2 high as in the manual), measurement float sent little endian and read LSB first, class bit 8 added 512, I/O value data coding, Sync only for sensor index 0xF_, I/O direction not set at start, high alarm hysteresis wrap, decision-matrix CAN filter read from the wrong EEPROM and built wrongly.
+- Fixed measurement data coding in events.md, duplicate remote variable rows and a duplicate abstraction name in the MDF.
+- Corrected spelling in documentation, MDF and comments, the CAN4VSCP bus name and mailto links.
 - Updated license to CERN (0d5865e)
 - Fixed cover page (6f6c2e4)
 - Cleanup (df59896)

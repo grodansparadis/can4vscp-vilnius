@@ -133,8 +133,8 @@
 // -----------------------------------------------
 
 // Alarm bits
-#define VSCP_ALARM_LOW                                  0x00000001
-#define VSCP_ALARM_HIGH                                 0x00000010
+#define VSCP_ALARM_LOW                                  0x02    // Bit 1, as in the manual
+#define VSCP_ALARM_HIGH                                 0x04    // Bit 2, as in the manual
 
 // Bits in A/D channel configuration register
 #define CONFIG_AD_LOW_ALARM_ENABLE                      0b00000010
@@ -361,9 +361,9 @@
 
 //      Page 2
 
-#define DESCION_MATRIX_PAGE                     2
-#define DESCION_MATRIX_ROWS                     4
-#define REG_DESCION_MATRIX                      0    // Start of matrix
+#define DECISION_MATRIX_PAGE                     2
+#define DECISION_MATRIX_ROWS                     4
+#define REG_DECISION_MATRIX                      0    // Start of matrix
 
 #define NUMBER_OF_REGISTER_PAGES                3
 
@@ -371,9 +371,9 @@
 
 #define VSCP_EEPROM_BOOTLOADER_FLAG             0x00	// Reserved for bootloader
 
-#define VSCP_EEPROM_NICKNAME                    0x01	// Persistant nickname id storage
-#define VSCP_EEPROM_CONTROL0                    0x02	// Persistant segment crc storage
-#define VSCP_EEPROM_CONTROL1                    0x03	// Persistant control byte
+#define VSCP_EEPROM_NICKNAME                    0x01	// Persistent nickname id storage
+#define VSCP_EEPROM_CONTROL0                    0x02	// Persistent segment crc storage
+#define VSCP_EEPROM_CONTROL1                    0x03	// Persistent control byte
 
 #define EEPROM_ZONE                             0x04	// Zone node belongs to
 #define EEPROM_SUBZONE                          0x05	// Subzone node belongs to

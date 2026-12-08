@@ -83,7 +83,7 @@ Alarm Levels
 47 - LSB low alarm level for channel 4. Read/Write.
 
 An alarm event will be sent out if the A/D channel is lower then this value. 
-Alarm state is reseted for level + hysterersis. 
+Alarm state is reset for level + hysterersis. 
 Flag must also be set to generate alarm.
 
 48 - MSB high alarm level for channel 0. Read/Write.
@@ -98,7 +98,7 @@ Flag must also be set to generate alarm.
 57 - LSB high alarm level for channel 4. Read/Write.
 
 An alarm event will be sent out if the A/D channel is higher then this value. 
-Alarm state is reseted for level - hysterersis. Flag must also be set to generate alarm.
+Alarm state is reset for level - hysterersis. Flag must also be set to generate alarm.
 
 Scaling
 
@@ -185,10 +185,10 @@ Temperature sensor
 64 - Hysteresis high temperature for temperature sensor.
 65 - Zone form temperature sensor alarms.
 66 - Subzone for temperature sensor alarms.
-67 - Absolut low for temperature sensor MSB. Write to reset.
-68 - Absolut low for temperature sensor LSB. Write to reset.
-69 - Absolut high for temperature sensor MSB. Write to reset.
-70 - Absolut high for temperature sensor LSB. Write to reset.
+67 - Absolute low for temperature sensor MSB. Write to reset.
+68 - Absolute low for temperature sensor LSB. Write to reset.
+69 - Absolute high for temperature sensor MSB. Write to reset.
+70 - Absolute high for temperature sensor LSB. Write to reset.
 
 71 - 127 - Decision Matrix (Eight elements).
 
@@ -259,7 +259,7 @@ Class=10, Type=6
 
 Alarm
 -----
-Class=1, Type=2 - Alarm occured
+Class=1, Type=2 - Alarm occurred
 Sensor index in byte 0 (0-5)
 
 TurnOn

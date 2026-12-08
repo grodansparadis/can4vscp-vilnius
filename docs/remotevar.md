@@ -30,10 +30,6 @@ inconvenient for a human user who is used to higher level types and this is what
 | ch1_report_interval   | uint16_t  | Report interval in milliseconds for channel 1. Set to zero to disable. |
 | ch2_report_interval   | uint16_t  | Report interval in milliseconds for channel 2. Set to zero to disable. |
 | ch3_report_interval   | uint16_t  | Report interval in milliseconds for channel 3. Set to zero to disable. |  
-| ch0_report_interval   | uint16_t  | Report interval in milliseconds for channel 0. Set to zero to disable. |
-| ch1_report_interval   | uint16_t  | Report interval in milliseconds for channel 1. Set to zero to disable. |
-| ch2_report_interval   | uint16_t  | Report interval in milliseconds for channel 2. Set to zero to disable. |
-| ch3_report_interval   | uint16_t  | Report interval in milliseconds for channel 3. Set to zero to disable. |
 
 ## A/D low alarm
 
@@ -61,10 +57,6 @@ High alarms will use index 0x80,0x81,0x82,0x83 (bit 7 set of the index byte) to 
 
 | Name  | Type      | Description |
 |-------|-----------|-------------|
-| ch0_measurement_report_interval   | uint16_t  | Measurement report interval for channel 0. Set to zero to disable. |
-| ch1_measurement_report_interval   | uint16_t  | Measurement report interval for channel 1. Set to zero to disable. |
-| ch2_measurement_report_interval   | uint16_t  | Measurement report interval for channel 2. Set to zero to disable. |
-| ch3_measurement_report_interval   | uint16_t  | Measurement report interval for channel 3. Set to zero to disable. |
 | ch0_measurement_report_interval   | uint16_t  | Measurement report interval for channel 0. Set to zero to disable. |
 | ch1_measurement_report_interval   | uint16_t  | Measurement report interval for channel 1. Set to zero to disable. |
 | ch2_measurement_report_interval   | uint16_t  | Measurement report interval for channel 2. Set to zero to disable. |

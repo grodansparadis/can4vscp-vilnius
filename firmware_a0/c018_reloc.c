@@ -31,7 +31,7 @@ _startup (void)
 
     clrf TBLPTRU, 0 // 1st silicon doesn't do this on POR
 
-    bcf __FPFLAGS,RND,0 // Initalize rounding flag for floating point libs
+    bcf __FPFLAGS,RND,0 // Initialize rounding flag for floating point libs
 _endasm loop:
 
   // Call the user's main routine

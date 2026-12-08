@@ -175,8 +175,8 @@ Control the behavior of the two I/O channels in this register.
 |  1     | Direction for I/O channel 1 (RC5). 0=output. 1=input. |
 |  2     | Reserved. |
 |  3     | Reserved. |
-|  4     | Send [CLASS1.INFOMATION, ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3)/[CLASS1.INFOMATION, OFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type4) event on input change if I/O 0 is set as input. |
-|  5  |   Send [CLASS1.INFOMATION, ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3)/[CLASS1.INFOMATION, OFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type4) event on input change if I/O 1 is set as input. |
+|  4     | Send [CLASS1.INFORMATION, ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3)/[CLASS1.INFORMATION, OFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type4) event on input change if I/O 0 is set as input. |
+|  5  |   Send [CLASS1.INFORMATION, ON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type3)/[CLASS1.INFORMATION, OFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.information?id=type4) event on input change if I/O 1 is set as input. |
 |  6     | Use [CLASS1.CONTROL, TURNON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5)/[CLASS1.CONTROL, TURNOFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type6) instead of ON/OFF for I/O 0. |
 |  7     | Use [CLASS1.CONTROL, TURNON](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5)/[CLASS1.CONTROL, TURNOFF](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type6) instead of ON/OFF for I/O 1. |
 
@@ -218,16 +218,16 @@ Currently the only class of events that can be sent is [CLASS1.MEASUREMENT](http
 |  Register   |  Page  |  Description |
 |  ---------- | ------ | ------------- |
 |  0          | 1      | VSCP event information for linearization channel 0<br><br>**bit 0** - Reserved.<br>**bit 1** - Reserved<br>**bit 2** - Reserved.<br>**bit 3** - Unit.<br>**bit 4** - Unit.<br>**bit 5** - Reserved.<br>**bit 6** - Class bit 8.<br>**bit 7** - Reserved.<br> |
-|  1    |      1   |   VSCP event information for linearization channel 0, VSCP Class low eight bits (Default is [10, CLASS1:MEASURMENET](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)). |
+|  1    |      1   |   VSCP event information for linearization channel 0, VSCP Class low eight bits (Default is [10, CLASS1:MEASUREMENT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)). |
 |  2          | 1      | VSCP event information for linearization channel 0, VSCP Type (Default is [16, Electrical Potential (Voltage))](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type16)).|
 |  3          | 1      | VSCP event information for linearization channel 1<br><br>**bit 0** - Reserved.<br>**bit 1** - Reserved.<br>**bit 2** - Reserved.<br>**bit 3** - Unit.<br>**bit 4** - Unit.<br>**bit 5** - Reserved.<br>**bit 6** - Class bit 8.<br>**bit 7** - Reserved.<br> |
-|  4          | 1      | VSCP event information for linearization channel 1, VSCP Class low eight bits (Default is [10, CLASS1:MEASURMENET](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)).|
+|  4          | 1      | VSCP event information for linearization channel 1, VSCP Class low eight bits (Default is [10, CLASS1:MEASUREMENT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)).|
 |  5         | 1      | VSCP event information for linearization channel 1, VSCP Type (Default is [16, Electrical Potential (Voltage))](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type16). |
 |  6          | 1      | VSCP event information for linearization channel 2<br><br>**bit 0** - Reserved.<br>**bit 1** - Reserved.<br>**bit 2** - Reserved.<br>**bit 3** - Unit.<br>**bit 4** - Unit.<br>**bit 5** - Reserved.<br>**bit 6** - Class bit 8.<br>**bit 7** - Reserved.<br> |
-|  7          | 1      | VSCP event information for linearization channel 2, VSCP Class low eight bits (Default is [10, CLASS1:MEASURMENET](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)).|
+|  7          | 1      | VSCP event information for linearization channel 2, VSCP Class low eight bits (Default is [10, CLASS1:MEASUREMENT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)).|
 |  8          | 1      | VSCP event information for linearization channel 2, VSCP Type (Default is [16, Electrical Potential (Voltage))](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type16).|
 |  9          | 1      | VSCP event information for linearization channel 3 <br><br> **bit 0** - Reserved.<br>**bit 1** - Reserved.<br>**bit 2** - Reserved.<br>**bit 3** - Unit.<br>**bit 4** - Unit.<br>**bit 5** - Reserved.<br>**bit 6** - Class bit 8.<br>**bit 7** - Reserved.<br> |
-|  10         | 1      | VSCP event information for linearization channel 3, VSCP Class low eight bits (Default is [10, CLASS1:MEASURMENET](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)).|
+|  10         | 1      | VSCP event information for linearization channel 3, VSCP Class low eight bits (Default is [10, CLASS1:MEASUREMENT](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement)).|
 |  11   |      1  |    VSCP event information for linearization channel 3, VSCP Type (Default is [16, Electrical Potential (Voltage))](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.measurement?id=type16). |
 
 

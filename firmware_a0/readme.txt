@@ -1,4 +1,4 @@
-Readme file for the Kelvin SHT11 project. This project is also the base for a VSCP implemention
+Readme file for the Kelvin SHT11 project. This project is also the base for a VSCP implementation
 on a Microchip 18F PIC device.
 
 Version 0.03 2004-12-24
@@ -13,7 +13,7 @@ into the chip before the working with the project. It also means that the enviro
 *not* to erase the chip before programming it.
 
 If no bootloader is required it is OK to use the standard C startup code, a standard linker description. In this 
-case the absolute vector address for the low priority interrup in main.c  must be changed back froo 0x218 to 0x18.
+case the absolute vector address for the low priority interrupt in main.c  must be changed back froo 0x218 to 0x18.
 
 
 
@@ -21,7 +21,7 @@ Steps you should go through to adopt this file for your own VSCP project.
 =========================================================================
 
 1.) The frequency for your system may be different. This will affect the CAN bit rate settings
-which are defined in the biginning of the can18f.c file. Here you also find the filter/mask 
+which are defined in the beginning of the can18f.c file. Here you also find the filter/mask 
 defines if you need to change these.
 
 Timer0 is used as a 1 ms timer for the VSCP functionality. You should adopt the timer reload value 
@@ -29,7 +29,7 @@ in the main.h file to your system.
 
 2.) The GUID (Glocal Unique ID) is defined in the beginning of vscp.c This number should be 
 different for each piece of equiment you produce. Regard it is as the device serial number. It
-can be moved to EEPROM if that is found more convinient. In that case the vscp_rcv_readreg 
+can be moved to EEPROM if that is found more convenient. In that case the vscp_rcv_readreg 
 procedure in vscp.c also has to be changed.
 
 3.) The device URL is defined in the beginning of the vscp.c file. This is an URL without the
