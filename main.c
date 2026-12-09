@@ -26,8 +26,7 @@
 #include "vscp-projdefs.h"
 
 #include <xc.h>
-#include <timers.h>
-#include <delays.h>
+#include "xc8-compat.h"     // Replaces plib (timers, ADC, EEPROM)
 #include <inttypes.h>
 #include <string.h>
 #include <ECAN.h>
@@ -81,7 +80,7 @@
 #endif
 
 
-#else if defined(_18F25K80) || defined(_18F26K80) || defined(_18F45K80) || defined(_18F46K80) || defined(_18F65K80) || defined(_18F66K80)
+#elif defined(_18F25K80) || defined(_18F26K80) || defined(_18F45K80) || defined(_18F46K80) || defined(_18F65K80) || defined(_18F66K80)
 
 
 // CONFIG1L
@@ -289,7 +288,9 @@ const uint8_t reg2eeprom_pg1[] = {
 //      	- Services GP3 Pin Change
 //////////////////////////////////////////////////////////////////////////////
 
-void interrupt low_priority  interrupt_at_low_vector( void )
+// Interrupt priorities are not enabled (IPEN = 0), so every interrupt goes
+// to the high priority vector (0x08, 0x808 behind the bootloader).
+void __interrupt(high_priority) interrupt_at_low_vector( void )
 {
     // Clock
     if ( INTCONbits.TMR0IF ) { // If a Timer0 Interrupt, Then...
@@ -595,7 +596,7 @@ void init()
             ADC_CH0 & ADC_INT_ON & ADC_11ANA &
             ADC_VREFPLUS_VDD & ADC_VREFMINUS_VSS,
             15);
-#else if defined(_18F25K80) || defined(_18F26K80) || defined(_18F45K80) || defined(_18F46K80) || defined(_18F65K80) || defined(_18F66K80)
+#elif defined(_18F25K80) || defined(_18F26K80) || defined(_18F45K80) || defined(_18F46K80) || defined(_18F65K80) || defined(_18F66K80)
     OpenADC(ADC_FOSC_64 & ADC_RIGHT_JUST & ADC_20_TAD,
                 ADC_CH0 & ADC_INT_ON,
                 15);
