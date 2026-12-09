@@ -10,9 +10,9 @@
       <itemPath>../version.h</itemPath>
       <itemPath>../vscp_compiler.h</itemPath>
       <itemPath>../vscp_projdefs.h</itemPath>
-      <itemPath>../../vscp-firmware/common/vscp-firmware.h</itemPath>
-      <itemPath>../../vscp-firmware/common/vscp_class.h</itemPath>
-      <itemPath>../../vscp-firmware/common/vscp_type.h</itemPath>
+      <itemPath>../../vscp-firmware/src/vscp-firmware.h</itemPath>
+      <itemPath>../../vscp-firmware/src/vscp-class.h</itemPath>
+      <itemPath>../../vscp-firmware/src/vscp-type.h</itemPath>
       <itemPath>../vilnius.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
@@ -31,15 +31,16 @@
                    displayName="Source Files"
                    projectFiles="true">
       <itemPath>../ECAN.c</itemPath>
+      <itemPath>../xc8-compat.c</itemPath>
+      <itemPath>../xc8-compat.h</itemPath>
       <itemPath>../main.c</itemPath>
-      <itemPath>../../vscp-firmware/common/vscp-firmware.c</itemPath>
+      <itemPath>../../vscp-firmware/src/vscp-firmware.c</itemPath>
     </logicalFolder>
     <itemPath>../HISTORY.txt</itemPath>
   </logicalFolder>
   <sourceRootList>
     <Elem>..</Elem>
-    <Elem>../../vscp-firmware/common</Elem>
-    <Elem>../../vscp-firmware/pic/common</Elem>
+    <Elem>../../vscp-firmware/src</Elem>
   </sourceRootList>
   <projectmakefile>Makefile</projectmakefile>
   <confs>
@@ -51,11 +52,11 @@
         <targetPluginBoard></targetPluginBoard>
         <platformTool></platformTool>
         <languageToolchain>XC8</languageToolchain>
-        <languageToolchainVersion>1.21</languageToolchainVersion>
+        <languageToolchainVersion>4.00</languageToolchainVersion>
         <platform>2</platform>
       </toolsSet>
       <packs>
-        <pack name="PIC18Fxxxx_DFP" vendor="Microchip" version="1.2.26"/>
+        <pack name="PIC18Fxxxx_DFP" vendor="Microchip" version="1.7.171"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>
@@ -92,8 +93,7 @@
         <property key="default-char-type" value="true"/>
         <property key="define-macros" value="DEBUG"/>
         <property key="disable-optimizations" value="false"/>
-        <property key="extra-include-directories"
-                  value=".;..;..\..\vscp-firmware\pic\common;..\..\vscp-firmware\common"/>
+        <property key="extra-include-directories" value="..;../../vscp-firmware/src"/>
         <property key="favor-optimization-for" value="+speed,-space"/>
         <property key="garbage-collect-data" value="true"/>
         <property key="garbage-collect-functions" value="true"/>
@@ -157,7 +157,7 @@
         <property key="keep-generated-startup.as" value="false"/>
         <property key="link-in-c-library" value="true"/>
         <property key="link-in-c-library-gcc" value=""/>
-        <property key="link-in-peripheral-library" value="true"/>
+        <property key="link-in-peripheral-library" value="false"/>
         <property key="managed-stack" value="false"/>
         <property key="opt-xc8-linker-file" value="false"/>
         <property key="opt-xc8-linker-link_startup" value="false"/>
@@ -192,11 +192,11 @@
         <targetPluginBoard></targetPluginBoard>
         <platformTool></platformTool>
         <languageToolchain>XC8</languageToolchain>
-        <languageToolchainVersion>1.21</languageToolchainVersion>
+        <languageToolchainVersion>4.00</languageToolchainVersion>
         <platform>2</platform>
       </toolsSet>
       <packs>
-        <pack name="PIC18Fxxxx_DFP" vendor="Microchip" version="1.2.26"/>
+        <pack name="PIC18Fxxxx_DFP" vendor="Microchip" version="1.7.171"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>
@@ -233,8 +233,7 @@
         <property key="default-char-type" value="true"/>
         <property key="define-macros" value=""/>
         <property key="disable-optimizations" value="false"/>
-        <property key="extra-include-directories"
-                  value=".;..;..\..\vscp-firmware\pic\common;..\..\vscp-firmware\common"/>
+        <property key="extra-include-directories" value="..;../../vscp-firmware/src"/>
         <property key="favor-optimization-for" value="+speed,-space"/>
         <property key="garbage-collect-data" value="true"/>
         <property key="garbage-collect-functions" value="true"/>
@@ -298,7 +297,7 @@
         <property key="keep-generated-startup.as" value="false"/>
         <property key="link-in-c-library" value="true"/>
         <property key="link-in-c-library-gcc" value=""/>
-        <property key="link-in-peripheral-library" value="true"/>
+        <property key="link-in-peripheral-library" value="false"/>
         <property key="managed-stack" value="false"/>
         <property key="opt-xc8-linker-file" value="false"/>
         <property key="opt-xc8-linker-link_startup" value="false"/>
@@ -333,11 +332,11 @@
         <targetPluginBoard></targetPluginBoard>
         <platformTool>noID</platformTool>
         <languageToolchain>XC8</languageToolchain>
-        <languageToolchainVersion>1.21</languageToolchainVersion>
+        <languageToolchainVersion>4.00</languageToolchainVersion>
         <platform>2</platform>
       </toolsSet>
       <packs>
-        <pack name="PIC18F-K_DFP" vendor="Microchip" version="1.3.84"/>
+        <pack name="PIC18F-K_DFP" vendor="Microchip" version="1.15.303"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>
@@ -374,8 +373,7 @@
         <property key="default-char-type" value="true"/>
         <property key="define-macros" value=""/>
         <property key="disable-optimizations" value="false"/>
-        <property key="extra-include-directories"
-                  value=".;..;..\..\vscp-firmware\pic\common;..\..\vscp-firmware\common"/>
+        <property key="extra-include-directories" value="..;../../vscp-firmware/src"/>
         <property key="favor-optimization-for" value="+speed,-space"/>
         <property key="garbage-collect-data" value="true"/>
         <property key="garbage-collect-functions" value="true"/>
@@ -439,7 +437,7 @@
         <property key="keep-generated-startup.as" value="false"/>
         <property key="link-in-c-library" value="true"/>
         <property key="link-in-c-library-gcc" value=""/>
-        <property key="link-in-peripheral-library" value="true"/>
+        <property key="link-in-peripheral-library" value="false"/>
         <property key="managed-stack" value="false"/>
         <property key="opt-xc8-linker-file" value="false"/>
         <property key="opt-xc8-linker-link_startup" value="false"/>
@@ -474,11 +472,11 @@
         <targetPluginBoard></targetPluginBoard>
         <platformTool></platformTool>
         <languageToolchain>XC8</languageToolchain>
-        <languageToolchainVersion>1.21</languageToolchainVersion>
+        <languageToolchainVersion>4.00</languageToolchainVersion>
         <platform>2</platform>
       </toolsSet>
       <packs>
-        <pack name="PIC18F-K_DFP" vendor="Microchip" version="1.3.84"/>
+        <pack name="PIC18F-K_DFP" vendor="Microchip" version="1.15.303"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>
@@ -515,8 +513,7 @@
         <property key="default-char-type" value="true"/>
         <property key="define-macros" value="DEBUG"/>
         <property key="disable-optimizations" value="false"/>
-        <property key="extra-include-directories"
-                  value=".;..;..\..\vscp-firmware\pic\common;..\..\vscp-firmware\common"/>
+        <property key="extra-include-directories" value="..;../../vscp-firmware/src"/>
         <property key="favor-optimization-for" value="+speed,-space"/>
         <property key="garbage-collect-data" value="true"/>
         <property key="garbage-collect-functions" value="true"/>
@@ -580,7 +577,7 @@
         <property key="keep-generated-startup.as" value="false"/>
         <property key="link-in-c-library" value="true"/>
         <property key="link-in-c-library-gcc" value=""/>
-        <property key="link-in-peripheral-library" value="true"/>
+        <property key="link-in-peripheral-library" value="false"/>
         <property key="managed-stack" value="false"/>
         <property key="opt-xc8-linker-file" value="false"/>
         <property key="opt-xc8-linker-link_startup" value="false"/>
