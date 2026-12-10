@@ -1,7 +1,7 @@
 
 ## Most current information
 
-You can find the most current information about the Vilnius module at <http://www.grodansparadis.com/vilnius/vilnius.html>. On the site you can also find links to the latest firmware, drivers and schematics etc for its use.
+You can find the most current information about the Vilnius module at <https://github.com/grodansparadis/can4vscp-vilnius>. On the site you can also find links to the latest firmware, drivers and schematics etc for its use.
 
 ## Installing the module
 
@@ -119,7 +119,7 @@ The LED is used to indicate the status of the module. It will light steady when 
   | LED        | Description |
   |------------|-------------|
   | Steady     | No error. Firmware running. |
-  | Blinking   | Module is going through the [nickname discovery process](http://www.vscp.org/docs/vscpspec/doku.php?id=vscp_level_i_specifics#address_or_nickname_assignment_for_level_i_nodes). |
+  | Blinking   | Module is going through the [nickname discovery process](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_level_i_specifics?id=address-or-nickname-assignment). |
 
 ### CAN
 
