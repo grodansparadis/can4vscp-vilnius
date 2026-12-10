@@ -1,7 +1,7 @@
 # Decision Matrix
 
 The full functionality of the decision matrix is explained [in the
-specification](http://www.vscp.org/docs/vscpspec/doku.php?id=decision_matrix).
+specification](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_decision_matrix).
 
 Vilnius have a decision matrix consisting of eight entries. This matrix can be used to control the I/O channels. Possible actions are listed in the table below.
 
