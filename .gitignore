@@ -114,3 +114,6 @@ eagle/vilnius_rev_c.s#7
 /Vilnius.X/nbproject/*.bash
 /Vilnius.X/dist/Relocated_2580/
 /Vilnius.X/build/Relocated_2580/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/can4vscp-vilnius.pdf

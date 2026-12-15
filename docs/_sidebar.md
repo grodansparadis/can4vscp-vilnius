@@ -11,3 +11,5 @@
 * [Recipes](./recipes.md)
 * [faq](./faq.md)
 * [Document History](./history.md)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/can4vscp-vilnius/releases/download/docs-latest/can4vscp-vilnius.pdf)
